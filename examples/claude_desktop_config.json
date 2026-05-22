@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "clinical": {
+      "command": "clinical-mcp-server",
+      "args": []
+    }
+  }
+}
